@@ -31,3 +31,7 @@
 8. Reinforment Learning
 
 * https://www.youtube.com/watch?v=xGD6rkPuQ7Q
+
+9. Random Forest
+
+* https://www.youtube.com/watch?v=9BWHR4JsTNU
